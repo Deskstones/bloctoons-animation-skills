@@ -11,7 +11,7 @@ Choose a medium/rendering pipeline, then choose shape language, line quality, sh
 | Style family | Defining properties | Illustrative productions |
 | --- | --- | --- |
 | [Western angular superhero](animation-styles/western-superhero.md) | Bold angular silhouettes, clean lines, flat cel shading, simplified heroic muscles, strong staging | Batman: The Animated Series; Justice League Unlimited |
-| Modern comic-book television | More complex anatomy, expressive acting, clear outlines and cinematic staging | Invincible; Young Justice |
+| [Modern comic-book television](animation-styles/modern-american-comic-book.md) | More complex anatomy, expressive acting, clear outlines and cinematic staging | Invincible; Young Justice |
 | Western anime-influenced | Western character design mixed with anime staging, expression and timing | Avatar: The Last Airbender; The Boondocks |
 | Geometric stylization | Strong shape masses, negative space, flat graphic compositions | Samurai Jack; Primal |
 | Adult sitcom 2D | Simplified recurring proportions, limited animation, dialogue and reaction holds | Family Guy; The Simpsons |
