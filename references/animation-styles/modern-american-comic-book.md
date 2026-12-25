@@ -12,6 +12,12 @@
 - Layered graphic cel shadows, with restrained ambient depth; still clearly a drawn 2D illustration.
 - Consistent character identity, teal jacket, mustard T-shirt, charcoal trousers, brown boots and plain light-gray ground.
 
+## Action scene comparison — Industrial Escape
+
+![Industrial Escape rendered in the modern American comic-book television aesthetic](../../assets/action-scenes/industrial-escape/modern-american-comic-book.webp)
+
+The original character-only illustration above remains unchanged. The action scene applies more refined anatomy, articulated faces and hands, curved interior garment contours and layered cel shading to the same [Industrial Escape benchmark](../action-scenes/industrial-escape.md). The low-angle composition, leap direction, motorcycle, environment, light and effects are closely matched to the canonical still. Small line and surface-detail differences reflect the drawing interpretation rather than a new scene.
+
 ## Motion and direction
 
 Prioritize clear key poses, natural weight shifts, nuanced reactions and motivated camera movement. Use dynamic perspective and concise cuts for action; preserve consistent costume and anatomical landmarks across angles. For quiet scenes, subtle facial acting and held poses may carry the performance.
@@ -20,6 +26,6 @@ Prioritize clear key poses, natural weight shifts, nuanced reactions and motivat
 
 Compare the [angular Western superhero sample](western-superhero.md): the modern illustration has narrower shoulders relative to the head, softer anatomical contours and a denser level of interior drawing. These aesthetic families overlap; the comparison illustrates one meaningful range, not a universal boundary. Invincible and Young Justice are illustrative production references, not templates to reproduce.
 
-The WebP demonstrates visual style only; timing, movement and acting quality require an animation test.
+The WebP illustrations demonstrate visual style and action staging only; timing, movement and acting quality require an animation test.
 
 See the [canonical reference character](../../assets/characters/README.md) and [style taxonomy](../animation-style-library.md).
