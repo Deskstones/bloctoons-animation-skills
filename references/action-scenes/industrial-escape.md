@@ -38,7 +38,7 @@ Adapt anatomy proportions within the target style, shape simplification, outline
 ## Target action categories (23)
 
 - [x] Western angular superhero
-- [ ] Modern American comic-book — revision pending
+- [x] Modern American comic-book
 - [ ] Western anime-inspired — revision pending
 - [ ] Geometric action
 - [ ] Gritty graphic-novel action

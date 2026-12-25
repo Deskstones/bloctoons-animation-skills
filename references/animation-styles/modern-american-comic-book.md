@@ -14,11 +14,9 @@
 
 ## Action scene comparison — Industrial Escape
 
-**Benchmark revision pending:** This existing action image represents the earlier composition without the woman and dog. Preserve the neutral character reference, and regenerate the action scene from the revised three-subject benchmark before treating it as complete.
+![Industrial Escape rendered in the modern American comic-book television aesthetic](../../assets/action-scenes/industrial-escape/modern-american-comic-book-v2.png)
 
-![Industrial Escape rendered in the modern American comic-book television aesthetic](../../assets/action-scenes/industrial-escape/modern-american-comic-book.webp)
-
-The original character-only illustration above remains unchanged. The action scene applies more refined anatomy, articulated faces and hands, curved interior garment contours and layered cel shading to the same [Industrial Escape benchmark](../action-scenes/industrial-escape.md). The low-angle composition, leap direction, motorcycle, environment, light and effects are closely matched to the canonical still. Small line and surface-detail differences reflect the drawing interpretation rather than a new scene.
+The original character-only illustration above remains unchanged. This revised full-resolution PNG includes the same woman and dog alongside the man. The action scene applies more refined anatomy, articulated faces and hands on both human characters, expressive naturalistic dog anatomy, curved interior garment contours and layered cel shading to the same [Industrial Escape benchmark](../action-scenes/industrial-escape.md). The low-angle composition, leap direction, motorcycle, environment, light and effects are closely matched to the canonical still. Small line and surface-detail differences reflect the drawing interpretation rather than a new scene.
 
 ## Motion and direction
 

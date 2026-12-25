@@ -5,7 +5,7 @@ Each entry preserves the original character-only study of the same [canonical re
 | Style | Character reference | Action scene — Industrial Escape | Documentation |
 | --- | --- | --- | --- |
 | Western angular superhero | ![Western angular superhero sample](../../assets/animation-styles/western-superhero.webp) | ![Western angular superhero Industrial Escape scene](../../assets/action-scenes/industrial-escape/western-superhero-v2.png) | [Style guide](western-superhero.md) |
-| Modern American comic-book | ![Modern American comic-book sample](../../assets/animation-styles/modern-american-comic-book.webp) | ![Modern American comic-book Industrial Escape scene](../../assets/action-scenes/industrial-escape/modern-american-comic-book.webp) **Revision pending** | [Style guide](modern-american-comic-book.md) |
+| Modern American comic-book | ![Modern American comic-book sample](../../assets/animation-styles/modern-american-comic-book.webp) | ![Modern American comic-book Industrial Escape scene](../../assets/action-scenes/industrial-escape/modern-american-comic-book-v2.png) | [Style guide](modern-american-comic-book.md) |
 | Western anime-inspired | ![Western anime-inspired sample](../../assets/animation-styles/western-anime-inspired.webp) | ![Western anime-inspired Industrial Escape scene](../../assets/action-scenes/industrial-escape/western-anime-inspired.webp) **Revision pending** | [Style guide](western-anime-inspired.md) |
 | Stylised geometric | ![Stylised geometric sample](../../assets/animation-styles/geometric-stylization.webp) | — | [Style guide](geometric-stylization.md) |
 | American adult sitcom | ![American adult sitcom sample](../../assets/animation-styles/adult-sitcom-animation.webp) | — | [Style guide](adult-sitcom-animation.md) |
