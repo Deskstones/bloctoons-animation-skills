@@ -42,7 +42,7 @@ Choose a medium/rendering pipeline, then choose shape language, line quality, sh
 | Cel-shaded 3D | Simplified lighting bands and stylized outlines over dimensional models | Dragon Ball Super: Super Hero; Trigun Stampede |
 | Photorealistic CGI | Highly detailed materials, naturalistic lighting and anatomy | Selected Love, Death & Robots episodes |
 | 3D fantasy donghua | Elaborate environments, supernatural effects and stylized dimensional characters | Soul Land; Battle Through the Heavens |
-| Ink/brush-influenced animation | Brush texture, expressive shapes, painterly action | Fog Hill of Five Elements |
+| [Ink/brush-influenced animation](animation-styles/ink-brush-martial-arts.md) | Brush texture, expressive shapes, painterly action | Fog Hill of Five Elements |
 | Motion comic | Layered illustrated panels with selective movement and compositing | Watchmen: Motion Comic |
 | Rubber hose | Elastic limbs, circular shapes, bouncy timing | The Cuphead Show!; early theatrical cartoons |
 | Cutout/rigged 2D | Flat assembled shapes, joint-based articulation, simplified motion | South Park; some educational animation |
