@@ -13,6 +13,12 @@
 
 The neutral backdrop and unchanged outfit keep the character comparisons consistent. Fantasy settings, armor and supernatural effects are not pictured here.
 
+## Action scene comparison — Industrial Escape
+
+![Industrial Escape in cinematic Western anime-inspired fantasy animation](../../assets/action-scenes/industrial-escape/cinematic-western-fantasy-v2.png)
+
+The original character-only study above is preserved. This full-resolution PNG interprets the same [revised Industrial Escape benchmark](../action-scenes/industrial-escape.md) with polished sculptural anatomy, precise expressive contours, nuanced cel-shadow modeling and stronger motivated warm rim light. The same man, woman, dog, motorcycle, props and urban environment are retained with closely matched placement, pose, camera and direction of sunlight. The increased edge illumination and surface modeling are rendering differences, not changes to the scene's lighting setup or genre-specific objects.
+
 ## Visual direction
 
 - Use original mythology, costume motifs and architectural designs appropriate to the fictional culture and story.
@@ -39,4 +45,4 @@ The neutral backdrop and unchanged outfit keep the character comparisons consist
 
 Compared with [gritty graphic-novel action](gritty-graphic-novel-action.md), this approach uses a more polished line treatment and layered cinematic shadow modeling. Compared with [dark fantasy anime](dark-fantasy-anime.md), it can support a broader spectrum of heroic, mythic and supernatural tones rather than predominantly gothic imagery.
 
-This still demonstrates associated character rendering, not fantasy worldbuilding, action choreography or actual animation. See [action choreography](../../skills/action-choreography/SKILL.md), [cinematography](../../skills/cinematography/SKILL.md), [lighting and colour](../../skills/lighting-and-colour/SKILL.md) and [effects animation](../../skills/effects-animation/SKILL.md).
+These stills demonstrate associated character rendering and action staging, not actual choreography or animation over time. See [action choreography](../../skills/action-choreography/SKILL.md), [cinematography](../../skills/cinematography/SKILL.md), [lighting and colour](../../skills/lighting-and-colour/SKILL.md) and [effects animation](../../skills/effects-animation/SKILL.md).

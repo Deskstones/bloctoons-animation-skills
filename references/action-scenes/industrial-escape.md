@@ -42,7 +42,7 @@ Adapt anatomy proportions within the target style, shape simplification, outline
 - [x] Western anime-inspired
 - [x] Geometric action
 - [x] Gritty graphic-novel action
-- [ ] Cinematic Western fantasy
+- [x] Cinematic Western fantasy
 - [ ] Classic shōnen action
 - [ ] Muscular martial arts
 - [ ] Modern cinematic action anime

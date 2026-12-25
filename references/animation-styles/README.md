@@ -26,7 +26,7 @@ Each entry preserves the original character-only study of the same [canonical re
 | Experimental action anime | ![Experimental action anime sample](../../assets/animation-styles/experimental-action-anime.webp) | — | [Style guide](experimental-action-anime.md) |
 | Mecha / mechanical anime | ![Mecha anime character-only sample](../../assets/animation-styles/mecha-anime.webp) | — | [Style guide](mecha-anime.md) |
 | Gritty graphic-novel action | ![Gritty graphic-novel action sample](../../assets/animation-styles/gritty-graphic-novel-action.webp) | ![Gritty graphic-novel Industrial Escape scene](../../assets/action-scenes/industrial-escape/gritty-graphic-novel-action-v2.png) | [Style guide](gritty-graphic-novel-action.md) |
-| Cinematic Western anime-inspired fantasy | ![Cinematic Western fantasy sample](../../assets/animation-styles/cinematic-western-fantasy.webp) | — | [Style guide](cinematic-western-fantasy.md) |
+| Cinematic Western anime-inspired fantasy | ![Cinematic Western fantasy sample](../../assets/animation-styles/cinematic-western-fantasy.webp) | ![Cinematic Western fantasy Industrial Escape scene](../../assets/action-scenes/industrial-escape/cinematic-western-fantasy-v2.png) | [Style guide](cinematic-western-fantasy.md) |
 | Ink-brush martial arts animation | ![Ink-brush martial arts sample](../../assets/animation-styles/ink-brush-martial-arts.webp) | — | [Style guide](ink-brush-martial-arts.md) |
 | Chinese 2D action donghua | ![Chinese 2D action donghua sample](../../assets/animation-styles/chinese-2d-donghua.webp) | — | [Style guide](chinese-2d-donghua.md) |
 | Motion-comic action | ![Motion-comic action sample](../../assets/animation-styles/motion-comic.webp) | — | [Style guide](motion-comic.md) |
