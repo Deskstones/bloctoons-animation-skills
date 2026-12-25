@@ -13,14 +13,17 @@
       "images": [
         {
           "type": "character",
-          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/western-superhero.webp"
+          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/western-superhero.webp",
+          "path": "assets/animation-styles/western-superhero.webp"
         },
         {
           "type": "action-scene",
-          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/action-scenes/industrial-escape/western-superhero-v2.png"
+          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/action-scenes/industrial-escape/western-superhero-v2.png",
+          "path": "assets/action-scenes/industrial-escape/western-superhero-v2.png"
         }
       ],
-      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/western-superhero.md"
+      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/western-superhero.md",
+      "reference": "references/animation-styles/western-superhero.md"
     },
     {
       "id": "modern-american-comic-book",
@@ -34,14 +37,17 @@
       "images": [
         {
           "type": "character",
-          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/modern-american-comic-book.webp"
+          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/modern-american-comic-book.webp",
+          "path": "assets/animation-styles/modern-american-comic-book.webp"
         },
         {
           "type": "action-scene",
-          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/action-scenes/industrial-escape/modern-american-comic-book-v2.png"
+          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/action-scenes/industrial-escape/modern-american-comic-book-v2.png",
+          "path": "assets/action-scenes/industrial-escape/modern-american-comic-book-v2.png"
         }
       ],
-      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/modern-american-comic-book.md"
+      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/modern-american-comic-book.md",
+      "reference": "references/animation-styles/modern-american-comic-book.md"
     },
     {
       "id": "western-anime-inspired",
@@ -55,14 +61,17 @@
       "images": [
         {
           "type": "character",
-          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/western-anime-inspired.webp"
+          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/western-anime-inspired.webp",
+          "path": "assets/animation-styles/western-anime-inspired.webp"
         },
         {
           "type": "action-scene",
-          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/action-scenes/industrial-escape/western-anime-inspired-v2.png"
+          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/action-scenes/industrial-escape/western-anime-inspired-v2.png",
+          "path": "assets/action-scenes/industrial-escape/western-anime-inspired-v2.png"
         }
       ],
-      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/western-anime-inspired.md"
+      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/western-anime-inspired.md",
+      "reference": "references/animation-styles/western-anime-inspired.md"
     },
     {
       "id": "geometric-stylization",
@@ -76,14 +85,17 @@
       "images": [
         {
           "type": "character",
-          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/geometric-stylization.webp"
+          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/geometric-stylization.webp",
+          "path": "assets/animation-styles/geometric-stylization.webp"
         },
         {
           "type": "action-scene",
-          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/action-scenes/industrial-escape/geometric-stylization-v2.png"
+          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/action-scenes/industrial-escape/geometric-stylization-v2.png",
+          "path": "assets/action-scenes/industrial-escape/geometric-stylization-v2.png"
         }
       ],
-      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/geometric-stylization.md"
+      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/geometric-stylization.md",
+      "reference": "references/animation-styles/geometric-stylization.md"
     },
     {
       "id": "adult-sitcom-animation",
@@ -97,10 +109,12 @@
       "images": [
         {
           "type": "character",
-          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/adult-sitcom-animation.webp"
+          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/adult-sitcom-animation.webp",
+          "path": "assets/animation-styles/adult-sitcom-animation.webp"
         }
       ],
-      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/adult-sitcom-animation.md"
+      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/adult-sitcom-animation.md",
+      "reference": "references/animation-styles/adult-sitcom-animation.md"
     },
     {
       "id": "graphic-comedy-cartoon",
@@ -114,10 +128,12 @@
       "images": [
         {
           "type": "character",
-          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/graphic-comedy-cartoon.webp"
+          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/graphic-comedy-cartoon.webp",
+          "path": "assets/animation-styles/graphic-comedy-cartoon.webp"
         }
       ],
-      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/graphic-comedy-cartoon.md"
+      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/graphic-comedy-cartoon.md",
+      "reference": "references/animation-styles/graphic-comedy-cartoon.md"
     },
     {
       "id": "expressive-childrens-cartoon",
@@ -131,10 +147,12 @@
       "images": [
         {
           "type": "character",
-          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/expressive-childrens-cartoon.webp"
+          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/expressive-childrens-cartoon.webp",
+          "path": "assets/animation-styles/expressive-childrens-cartoon.webp"
         }
       ],
-      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/expressive-childrens-cartoon.md"
+      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/expressive-childrens-cartoon.md",
+      "reference": "references/animation-styles/expressive-childrens-cartoon.md"
     },
     {
       "id": "classical-theatrical",
@@ -148,10 +166,12 @@
       "images": [
         {
           "type": "character",
-          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/classical-theatrical.webp"
+          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/classical-theatrical.webp",
+          "path": "assets/animation-styles/classical-theatrical.webp"
         }
       ],
-      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/classical-theatrical.md"
+      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/classical-theatrical.md",
+      "reference": "references/animation-styles/classical-theatrical.md"
     },
     {
       "id": "classical-feature-2d",
@@ -165,10 +185,12 @@
       "images": [
         {
           "type": "character",
-          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/classical-feature-2d.webp"
+          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/classical-feature-2d.webp",
+          "path": "assets/animation-styles/classical-feature-2d.webp"
         }
       ],
-      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/classical-feature-2d.md"
+      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/classical-feature-2d.md",
+      "reference": "references/animation-styles/classical-feature-2d.md"
     },
     {
       "id": "classic-shonen-anime",
@@ -182,10 +204,12 @@
       "images": [
         {
           "type": "character",
-          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/classic-shonen-anime.webp"
+          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/classic-shonen-anime.webp",
+          "path": "assets/animation-styles/classic-shonen-anime.webp"
         }
       ],
-      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/classic-shonen-anime.md"
+      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/classic-shonen-anime.md",
+      "reference": "references/animation-styles/classic-shonen-anime.md"
     },
     {
       "id": "muscular-martial-arts-anime",
@@ -199,10 +223,12 @@
       "images": [
         {
           "type": "character",
-          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/muscular-martial-arts-anime.webp"
+          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/muscular-martial-arts-anime.webp",
+          "path": "assets/animation-styles/muscular-martial-arts-anime.webp"
         }
       ],
-      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/muscular-martial-arts-anime.md"
+      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/muscular-martial-arts-anime.md",
+      "reference": "references/animation-styles/muscular-martial-arts-anime.md"
     },
     {
       "id": "cinematic-action-anime",
@@ -216,10 +242,12 @@
       "images": [
         {
           "type": "character",
-          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/cinematic-action-anime.webp"
+          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/cinematic-action-anime.webp",
+          "path": "assets/animation-styles/cinematic-action-anime.webp"
         }
       ],
-      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/cinematic-action-anime.md"
+      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/cinematic-action-anime.md",
+      "reference": "references/animation-styles/cinematic-action-anime.md"
     },
     {
       "id": "mature-naturalistic-anime",
@@ -233,10 +261,12 @@
       "images": [
         {
           "type": "character",
-          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/mature-naturalistic-anime.webp"
+          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/mature-naturalistic-anime.webp",
+          "path": "assets/animation-styles/mature-naturalistic-anime.webp"
         }
       ],
-      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/mature-naturalistic-anime.md"
+      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/mature-naturalistic-anime.md",
+      "reference": "references/animation-styles/mature-naturalistic-anime.md"
     },
     {
       "id": "dark-fantasy-anime",
@@ -250,10 +280,12 @@
       "images": [
         {
           "type": "character",
-          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/dark-fantasy-anime.webp"
+          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/dark-fantasy-anime.webp",
+          "path": "assets/animation-styles/dark-fantasy-anime.webp"
         }
       ],
-      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/dark-fantasy-anime.md"
+      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/dark-fantasy-anime.md",
+      "reference": "references/animation-styles/dark-fantasy-anime.md"
     },
     {
       "id": "retro-90s-anime",
@@ -267,10 +299,12 @@
       "images": [
         {
           "type": "character",
-          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/retro-90s-anime.webp"
+          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/retro-90s-anime.webp",
+          "path": "assets/animation-styles/retro-90s-anime.webp"
         }
       ],
-      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/retro-90s-anime.md"
+      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/retro-90s-anime.md",
+      "reference": "references/animation-styles/retro-90s-anime.md"
     },
     {
       "id": "cyberpunk-anime",
@@ -284,10 +318,12 @@
       "images": [
         {
           "type": "character",
-          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/cyberpunk-anime.webp"
+          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/cyberpunk-anime.webp",
+          "path": "assets/animation-styles/cyberpunk-anime.webp"
         }
       ],
-      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/cyberpunk-anime.md"
+      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/cyberpunk-anime.md",
+      "reference": "references/animation-styles/cyberpunk-anime.md"
     },
     {
       "id": "painterly-fantasy-anime",
@@ -301,10 +337,12 @@
       "images": [
         {
           "type": "character",
-          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/painterly-fantasy-anime.webp"
+          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/painterly-fantasy-anime.webp",
+          "path": "assets/animation-styles/painterly-fantasy-anime.webp"
         }
       ],
-      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/painterly-fantasy-anime.md"
+      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/painterly-fantasy-anime.md",
+      "reference": "references/animation-styles/painterly-fantasy-anime.md"
     },
     {
       "id": "detailed-background-anime",
@@ -318,10 +356,12 @@
       "images": [
         {
           "type": "character",
-          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/detailed-background-anime-character-only.webp"
+          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/detailed-background-anime-character-only.webp",
+          "path": "assets/animation-styles/detailed-background-anime-character-only.webp"
         }
       ],
-      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/detailed-background-anime.md"
+      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/detailed-background-anime.md",
+      "reference": "references/animation-styles/detailed-background-anime.md"
     },
     {
       "id": "elastic-action-anime",
@@ -335,10 +375,12 @@
       "images": [
         {
           "type": "character",
-          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/elastic-action-anime.webp"
+          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/elastic-action-anime.webp",
+          "path": "assets/animation-styles/elastic-action-anime.webp"
         }
       ],
-      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/elastic-action-anime.md"
+      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/elastic-action-anime.md",
+      "reference": "references/animation-styles/elastic-action-anime.md"
     },
     {
       "id": "experimental-action-anime",
@@ -352,10 +394,12 @@
       "images": [
         {
           "type": "character",
-          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/experimental-action-anime.webp"
+          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/experimental-action-anime.webp",
+          "path": "assets/animation-styles/experimental-action-anime.webp"
         }
       ],
-      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/experimental-action-anime.md"
+      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/experimental-action-anime.md",
+      "reference": "references/animation-styles/experimental-action-anime.md"
     },
     {
       "id": "mecha-anime",
@@ -369,10 +413,12 @@
       "images": [
         {
           "type": "character",
-          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/mecha-anime.webp"
+          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/mecha-anime.webp",
+          "path": "assets/animation-styles/mecha-anime.webp"
         }
       ],
-      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/mecha-anime.md"
+      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/mecha-anime.md",
+      "reference": "references/animation-styles/mecha-anime.md"
     },
     {
       "id": "gritty-graphic-novel-action",
@@ -386,14 +432,17 @@
       "images": [
         {
           "type": "character",
-          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/gritty-graphic-novel-action.webp"
+          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/gritty-graphic-novel-action.webp",
+          "path": "assets/animation-styles/gritty-graphic-novel-action.webp"
         },
         {
           "type": "action-scene",
-          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/action-scenes/industrial-escape/gritty-graphic-novel-action-v2.png"
+          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/action-scenes/industrial-escape/gritty-graphic-novel-action-v2.png",
+          "path": "assets/action-scenes/industrial-escape/gritty-graphic-novel-action-v2.png"
         }
       ],
-      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/gritty-graphic-novel-action.md"
+      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/gritty-graphic-novel-action.md",
+      "reference": "references/animation-styles/gritty-graphic-novel-action.md"
     },
     {
       "id": "cinematic-western-fantasy",
@@ -407,14 +456,17 @@
       "images": [
         {
           "type": "character",
-          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/cinematic-western-fantasy.webp"
+          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/cinematic-western-fantasy.webp",
+          "path": "assets/animation-styles/cinematic-western-fantasy.webp"
         },
         {
           "type": "action-scene",
-          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/action-scenes/industrial-escape/cinematic-western-fantasy-v2.png"
+          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/action-scenes/industrial-escape/cinematic-western-fantasy-v2.png",
+          "path": "assets/action-scenes/industrial-escape/cinematic-western-fantasy-v2.png"
         }
       ],
-      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/cinematic-western-fantasy.md"
+      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/cinematic-western-fantasy.md",
+      "reference": "references/animation-styles/cinematic-western-fantasy.md"
     },
     {
       "id": "ink-brush-martial-arts",
@@ -427,10 +479,12 @@
       "images": [
         {
           "type": "character",
-          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/ink-brush-martial-arts.webp"
+          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/ink-brush-martial-arts.webp",
+          "path": "assets/animation-styles/ink-brush-martial-arts.webp"
         }
       ],
-      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/ink-brush-martial-arts.md"
+      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/ink-brush-martial-arts.md",
+      "reference": "references/animation-styles/ink-brush-martial-arts.md"
     },
     {
       "id": "chinese-2d-donghua",
@@ -444,10 +498,12 @@
       "images": [
         {
           "type": "character",
-          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/chinese-2d-donghua.webp"
+          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/chinese-2d-donghua.webp",
+          "path": "assets/animation-styles/chinese-2d-donghua.webp"
         }
       ],
-      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/chinese-2d-donghua.md"
+      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/chinese-2d-donghua.md",
+      "reference": "references/animation-styles/chinese-2d-donghua.md"
     },
     {
       "id": "motion-comic",
@@ -460,10 +516,12 @@
       "images": [
         {
           "type": "character",
-          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/motion-comic.webp"
+          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/motion-comic.webp",
+          "path": "assets/animation-styles/motion-comic.webp"
         }
       ],
-      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/motion-comic.md"
+      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/motion-comic.md",
+      "reference": "references/animation-styles/motion-comic.md"
     },
     {
       "id": "rotoscope",
@@ -477,10 +535,12 @@
       "images": [
         {
           "type": "character",
-          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/rotoscope.webp"
+          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/rotoscope.webp",
+          "path": "assets/animation-styles/rotoscope.webp"
         }
       ],
-      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/rotoscope.md"
+      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/rotoscope.md",
+      "reference": "references/animation-styles/rotoscope.md"
     },
     {
       "id": "pixel-art",
@@ -493,10 +553,13 @@
       "images": [
         {
           "type": "character",
-          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/pixel-art.webp"
+          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/pixel-art.webp",
+          "path": "assets/animation-styles/pixel-art.webp"
         }
       ],
-      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/pixel-art.md"
+      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/pixel-art.md",
+      "reference": "references/animation-styles/pixel-art.md"
     }
-  ]
+  ],
+  "base_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/"
 }
