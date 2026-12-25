@@ -14,7 +14,7 @@ Choose a medium/rendering pipeline, then choose shape language, line quality, sh
 | [Modern comic-book television](animation-styles/modern-american-comic-book.md) | More complex anatomy, expressive acting, clear outlines and cinematic staging | Invincible; Young Justice |
 | [Western anime-influenced](animation-styles/western-anime-inspired.md) | Western character design mixed with anime staging, expression and timing | Avatar: The Last Airbender; The Boondocks |
 | [Geometric stylization](animation-styles/geometric-stylization.md) | Strong shape masses, negative space, flat graphic compositions | Samurai Jack; Primal |
-| Adult sitcom 2D | Simplified recurring proportions, limited animation, dialogue and reaction holds | Family Guy; The Simpsons |
+| [Adult sitcom 2D](animation-styles/adult-sitcom-animation.md) | Simplified recurring proportions, limited animation, dialogue and reaction holds | Family Guy; The Simpsons |
 | Exaggerated children's 2D | Playful shape language, elastic expressions, bold color, stylized movements | SpongeBob SquarePants; Dexter's Laboratory |
 | Classical theatrical 2D | Expressive squash and stretch, physical comedy, pose-driven movement | Tom and Jerry; Looney Tunes |
 | Classical feature 2D | Detailed model sheets, expressive full-body acting, painterly backgrounds | Tarzan; Mulan |
