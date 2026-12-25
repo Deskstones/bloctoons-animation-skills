@@ -20,7 +20,7 @@ Choose a medium/rendering pipeline, then choose shape language, line quality, sh
 | [Classical theatrical 2D](animation-styles/classical-theatrical.md) | Expressive squash and stretch, physical comedy, pose-driven movement | Tom and Jerry; Looney Tunes |
 | [Classical feature 2D](animation-styles/classical-feature-2d.md) | Detailed model sheets, expressive full-body acting, painterly backgrounds | Tarzan; Mulan |
 | [Shōnen-inspired action](animation-styles/classic-shonen-anime.md) | Expressive anime faces, sharp poses, dynamic movement and heightened effects | Naruto; Bleach |
-| Muscular martial arts | Dramatic anatomy, rigid silhouettes, forceful movement accents | Dragon Ball Z; Baki |
+| [Muscular martial arts](animation-styles/muscular-martial-arts-anime.md) | Dramatic anatomy, rigid silhouettes, forceful movement accents | Dragon Ball Z; Baki |
 | Cinematic action anime | Grounded framing, refined linework, anime effects, realistic or varied body proportions | Chainsaw Man; Jujutsu Kaisen |
 | Mature naturalistic anime | Believable acting, subdued color, relatively natural proportions | Monster; Vinland Saga |
 | Gothic/dark fantasy 2D | Shadow-heavy lighting, period or fantasy environments, detailed costumes | Vampire Hunter D: Bloodlust; Castlevania |
