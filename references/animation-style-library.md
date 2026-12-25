@@ -34,7 +34,7 @@ Choose a medium/rendering pipeline, then choose shape language, line quality, sh
 | [Expressive experimental anime](animation-styles/experimental-action-anime.md) | Deliberately loose linework, abstraction and varied drawing timing | Mob Psycho 100; Ping Pong the Animation |
 | [Mecha / mechanical anime](animation-styles/mecha-anime.md) | Geometric machinery, cockpit/exterior framing, mechanically readable motion | Gundam; Redline (vehicle action) |
 | [Gritty graphic-novel action](animation-styles/gritty-graphic-novel-action.md) | Rough textured contours, weathered locations, heavy cel shadows, expressive anatomy | Afro Samurai; Seis Manos |
-| Cinematic western anime-inspired fantasy | Mature stylization, sophisticated shadows, detailed environments | Blood of Zeus; The Witcher: Nightmare of the Wolf |
+| [Cinematic western anime-inspired fantasy](animation-styles/cinematic-western-fantasy.md) | Mature stylization, sophisticated shadows, detailed environments | Blood of Zeus; The Witcher: Nightmare of the Wolf |
 | Stylized feature CGI | Sculptural character shapes, dimensional lighting, smooth and pose-driven acting | The Incredibles; Coco |
 | Broad expressive CGI | Caricature, expressive timing, comedic physicality | Kung Fu Panda; Shrek |
 | Painterly 3D/hybrid | Textured surfaces, stylized lighting, visible painterly design and 2D accents | Arcane; Blue Eye Samurai |

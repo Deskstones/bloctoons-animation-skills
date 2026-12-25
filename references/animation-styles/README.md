@@ -26,6 +26,7 @@ Each entry features the same [canonical reference character](../../assets/charac
 | Experimental action anime | ![Experimental action anime sample](../../assets/animation-styles/experimental-action-anime.webp) | [Style guide](experimental-action-anime.md) |
 | Mecha / mechanical anime | ![Mecha anime character-only sample](../../assets/animation-styles/mecha-anime.webp) | [Style guide](mecha-anime.md) |
 | Gritty graphic-novel action | ![Gritty graphic-novel action sample](../../assets/animation-styles/gritty-graphic-novel-action.webp) | [Style guide](gritty-graphic-novel-action.md) |
+| Cinematic Western anime-inspired fantasy | ![Cinematic Western fantasy sample](../../assets/animation-styles/cinematic-western-fantasy.webp) | [Style guide](cinematic-western-fantasy.md) |
 
 More styles will be added individually. The artwork is original generated illustration, not a screenshot or character from a referenced production.
 
