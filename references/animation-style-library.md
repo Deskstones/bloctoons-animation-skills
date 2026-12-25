@@ -44,7 +44,7 @@ Choose a medium/rendering pipeline, then choose shape language, line quality, sh
 | [Chinese 2D action donghua](animation-styles/chinese-2d-donghua.md) | Refined hand-drawn character design, flowing movement, martial arts and expressive action effects (one broad approach) | The King's Avatar; A Will Eternal |
 | 3D fantasy donghua | Elaborate environments, supernatural effects and stylized dimensional characters | Soul Land; Battle Through the Heavens |
 | [Ink/brush-influenced animation](animation-styles/ink-brush-martial-arts.md) | Brush texture, expressive shapes, painterly action | Fog Hill of Five Elements |
-| Motion comic | Layered illustrated panels with selective movement and compositing | Watchmen: Motion Comic |
+| [Motion comic](animation-styles/motion-comic.md) | Layered illustrated panels with selective movement and compositing | Watchmen: Motion Comic |
 | Rubber hose | Elastic limbs, circular shapes, bouncy timing | The Cuphead Show!; early theatrical cartoons |
 | Cutout/rigged 2D | Flat assembled shapes, joint-based articulation, simplified motion | South Park; some educational animation |
 | Puppet stop motion | Physical-feeling surfaces and deliberately photographed poses | Coraline; Fantastic Mr. Fox |
