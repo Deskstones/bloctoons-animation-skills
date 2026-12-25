@@ -1,0 +1,502 @@
+{
+  "schema_version": 1,
+  "styles": [
+    {
+      "id": "western-superhero",
+      "name": "Western angular superhero",
+      "category": "action",
+      "description": "Bold angular silhouettes, clean lines, flat cel shading, simplified heroic muscles, strong staging",
+      "examples": [
+        "Batman: The Animated Series",
+        "Justice League Unlimited"
+      ],
+      "images": [
+        {
+          "type": "character",
+          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/western-superhero.webp"
+        },
+        {
+          "type": "action-scene",
+          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/action-scenes/industrial-escape/western-superhero-v2.png"
+        }
+      ],
+      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/western-superhero.md"
+    },
+    {
+      "id": "modern-american-comic-book",
+      "name": "Modern American comic-book",
+      "category": "action",
+      "description": "More complex anatomy, expressive acting, clear outlines and cinematic staging",
+      "examples": [
+        "Invincible",
+        "Young Justice"
+      ],
+      "images": [
+        {
+          "type": "character",
+          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/modern-american-comic-book.webp"
+        },
+        {
+          "type": "action-scene",
+          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/action-scenes/industrial-escape/modern-american-comic-book-v2.png"
+        }
+      ],
+      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/modern-american-comic-book.md"
+    },
+    {
+      "id": "western-anime-inspired",
+      "name": "Western anime-inspired",
+      "category": "action",
+      "description": "Western character design mixed with anime staging, expression and timing",
+      "examples": [
+        "Avatar: The Last Airbender",
+        "The Boondocks"
+      ],
+      "images": [
+        {
+          "type": "character",
+          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/western-anime-inspired.webp"
+        },
+        {
+          "type": "action-scene",
+          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/action-scenes/industrial-escape/western-anime-inspired-v2.png"
+        }
+      ],
+      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/western-anime-inspired.md"
+    },
+    {
+      "id": "geometric-stylization",
+      "name": "Stylised geometric",
+      "category": "action",
+      "description": "Strong shape masses, negative space, flat graphic compositions",
+      "examples": [
+        "Samurai Jack",
+        "Primal"
+      ],
+      "images": [
+        {
+          "type": "character",
+          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/geometric-stylization.webp"
+        },
+        {
+          "type": "action-scene",
+          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/action-scenes/industrial-escape/geometric-stylization-v2.png"
+        }
+      ],
+      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/geometric-stylization.md"
+    },
+    {
+      "id": "adult-sitcom-animation",
+      "name": "American adult sitcom",
+      "category": "comedy",
+      "description": "Simplified recurring proportions, limited animation, dialogue and reaction holds",
+      "examples": [
+        "Family Guy",
+        "The Simpsons"
+      ],
+      "images": [
+        {
+          "type": "character",
+          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/adult-sitcom-animation.webp"
+        }
+      ],
+      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/adult-sitcom-animation.md"
+    },
+    {
+      "id": "graphic-comedy-cartoon",
+      "name": "Exaggerated graphic comedy cartoon",
+      "category": "comedy",
+      "description": "Extreme shape contrast, stylized anatomy, graphic lines, vivid flat color",
+      "examples": [
+        "Dexter's Laboratory",
+        "Johnny Bravo"
+      ],
+      "images": [
+        {
+          "type": "character",
+          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/graphic-comedy-cartoon.webp"
+        }
+      ],
+      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/graphic-comedy-cartoon.md"
+    },
+    {
+      "id": "expressive-childrens-cartoon",
+      "name": "Expressive children's cartoon",
+      "category": "comedy",
+      "description": "Flexible shapes, elastic facial expressions, playful color and comedic movement",
+      "examples": [
+        "SpongeBob SquarePants",
+        "The Fairly OddParents"
+      ],
+      "images": [
+        {
+          "type": "character",
+          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/expressive-childrens-cartoon.webp"
+        }
+      ],
+      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/expressive-childrens-cartoon.md"
+    },
+    {
+      "id": "classical-theatrical",
+      "name": "Classical theatrical 2D",
+      "category": "comedy",
+      "description": "Expressive squash and stretch, physical comedy, pose-driven movement",
+      "examples": [
+        "Tom and Jerry",
+        "Looney Tunes"
+      ],
+      "images": [
+        {
+          "type": "character",
+          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/classical-theatrical.webp"
+        }
+      ],
+      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/classical-theatrical.md"
+    },
+    {
+      "id": "classical-feature-2d",
+      "name": "Classical feature 2D",
+      "category": "drama/fantasy",
+      "description": "Detailed model sheets, expressive full-body acting, painterly backgrounds",
+      "examples": [
+        "Tarzan",
+        "Mulan"
+      ],
+      "images": [
+        {
+          "type": "character",
+          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/classical-feature-2d.webp"
+        }
+      ],
+      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/classical-feature-2d.md"
+    },
+    {
+      "id": "classic-shonen-anime",
+      "name": "Classic shōnen-inspired action anime",
+      "category": "action",
+      "description": "Expressive anime faces, sharp poses, dynamic movement and heightened effects",
+      "examples": [
+        "Naruto",
+        "Bleach"
+      ],
+      "images": [
+        {
+          "type": "character",
+          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/classic-shonen-anime.webp"
+        }
+      ],
+      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/classic-shonen-anime.md"
+    },
+    {
+      "id": "muscular-martial-arts-anime",
+      "name": "Muscular martial arts anime",
+      "category": "action",
+      "description": "Dramatic anatomy, rigid silhouettes, forceful movement accents",
+      "examples": [
+        "Dragon Ball Z",
+        "Baki"
+      ],
+      "images": [
+        {
+          "type": "character",
+          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/muscular-martial-arts-anime.webp"
+        }
+      ],
+      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/muscular-martial-arts-anime.md"
+    },
+    {
+      "id": "cinematic-action-anime",
+      "name": "Modern cinematic action anime",
+      "category": "action",
+      "description": "Grounded framing, refined linework, anime effects, realistic or varied body proportions",
+      "examples": [
+        "Chainsaw Man",
+        "Jujutsu Kaisen"
+      ],
+      "images": [
+        {
+          "type": "character",
+          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/cinematic-action-anime.webp"
+        }
+      ],
+      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/cinematic-action-anime.md"
+    },
+    {
+      "id": "mature-naturalistic-anime",
+      "name": "Mature naturalistic anime",
+      "category": "drama/fantasy",
+      "description": "Believable acting, subdued color, relatively natural proportions",
+      "examples": [
+        "Monster",
+        "Vinland Saga"
+      ],
+      "images": [
+        {
+          "type": "character",
+          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/mature-naturalistic-anime.webp"
+        }
+      ],
+      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/mature-naturalistic-anime.md"
+    },
+    {
+      "id": "dark-fantasy-anime",
+      "name": "Dark fantasy anime",
+      "category": "action",
+      "description": "Shadow-heavy lighting, period or fantasy environments, detailed costumes",
+      "examples": [
+        "Vampire Hunter D: Bloodlust",
+        "Castlevania"
+      ],
+      "images": [
+        {
+          "type": "character",
+          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/dark-fantasy-anime.webp"
+        }
+      ],
+      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/dark-fantasy-anime.md"
+    },
+    {
+      "id": "retro-90s-anime",
+      "name": "Retro 1990s anime",
+      "category": "action",
+      "description": "Flat opaque color, painted backgrounds, film-like texture, stepped holds",
+      "examples": [
+        "Cowboy Bebop",
+        "Trigun"
+      ],
+      "images": [
+        {
+          "type": "character",
+          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/retro-90s-anime.webp"
+        }
+      ],
+      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/retro-90s-anime.md"
+    },
+    {
+      "id": "cyberpunk-anime",
+      "name": "Cyberpunk anime",
+      "category": "action",
+      "description": "Industrial details, dense futuristic environments, contrast and neon used selectively",
+      "examples": [
+        "Akira",
+        "Ghost in the Shell"
+      ],
+      "images": [
+        {
+          "type": "character",
+          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/cyberpunk-anime.webp"
+        }
+      ],
+      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/cyberpunk-anime.md"
+    },
+    {
+      "id": "painterly-fantasy-anime",
+      "name": "Painterly fantasy anime",
+      "category": "drama/fantasy",
+      "description": "Organic character shapes, textured landscapes, softness and detailed everyday motion",
+      "examples": [
+        "Spirited Away",
+        "Princess Mononoke"
+      ],
+      "images": [
+        {
+          "type": "character",
+          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/painterly-fantasy-anime.webp"
+        }
+      ],
+      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/painterly-fantasy-anime.md"
+    },
+    {
+      "id": "detailed-background-anime",
+      "name": "Photorealistic-detail background anime",
+      "category": "drama/fantasy",
+      "description": "Lived-in environments, atmospheric light, detailed buildings and skies",
+      "examples": [
+        "Your Name",
+        "Weathering with You"
+      ],
+      "images": [
+        {
+          "type": "character",
+          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/detailed-background-anime-character-only.webp"
+        }
+      ],
+      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/detailed-background-anime.md"
+    },
+    {
+      "id": "elastic-action-anime",
+      "name": "Elastic exaggerated action anime",
+      "category": "action",
+      "description": "Inventive proportions, expressive distortion, bold silhouettes",
+      "examples": [
+        "One Piece",
+        "Dr. Slump"
+      ],
+      "images": [
+        {
+          "type": "character",
+          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/elastic-action-anime.webp"
+        }
+      ],
+      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/elastic-action-anime.md"
+    },
+    {
+      "id": "experimental-action-anime",
+      "name": "Experimental action anime",
+      "category": "action",
+      "description": "Deliberately loose linework, abstraction and varied drawing timing",
+      "examples": [
+        "Mob Psycho 100",
+        "Ping Pong the Animation"
+      ],
+      "images": [
+        {
+          "type": "character",
+          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/experimental-action-anime.webp"
+        }
+      ],
+      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/experimental-action-anime.md"
+    },
+    {
+      "id": "mecha-anime",
+      "name": "Mecha / mechanical anime",
+      "category": "action",
+      "description": "Geometric machinery, cockpit/exterior framing, mechanically readable motion",
+      "examples": [
+        "Gundam",
+        "Redline (vehicle action)"
+      ],
+      "images": [
+        {
+          "type": "character",
+          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/mecha-anime.webp"
+        }
+      ],
+      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/mecha-anime.md"
+    },
+    {
+      "id": "gritty-graphic-novel-action",
+      "name": "Gritty graphic-novel action",
+      "category": "action",
+      "description": "Rough textured contours, weathered locations, heavy cel shadows, expressive anatomy",
+      "examples": [
+        "Afro Samurai",
+        "Seis Manos"
+      ],
+      "images": [
+        {
+          "type": "character",
+          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/gritty-graphic-novel-action.webp"
+        },
+        {
+          "type": "action-scene",
+          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/action-scenes/industrial-escape/gritty-graphic-novel-action-v2.png"
+        }
+      ],
+      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/gritty-graphic-novel-action.md"
+    },
+    {
+      "id": "cinematic-western-fantasy",
+      "name": "Cinematic Western anime-inspired fantasy",
+      "category": "action",
+      "description": "Mature stylization, sophisticated shadows, detailed environments",
+      "examples": [
+        "Blood of Zeus",
+        "The Witcher: Nightmare of the Wolf"
+      ],
+      "images": [
+        {
+          "type": "character",
+          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/cinematic-western-fantasy.webp"
+        },
+        {
+          "type": "action-scene",
+          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/action-scenes/industrial-escape/cinematic-western-fantasy-v2.png"
+        }
+      ],
+      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/cinematic-western-fantasy.md"
+    },
+    {
+      "id": "ink-brush-martial-arts",
+      "name": "Ink-brush martial arts animation",
+      "category": "action",
+      "description": "Brush texture, expressive shapes, painterly action",
+      "examples": [
+        "Fog Hill of Five Elements"
+      ],
+      "images": [
+        {
+          "type": "character",
+          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/ink-brush-martial-arts.webp"
+        }
+      ],
+      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/ink-brush-martial-arts.md"
+    },
+    {
+      "id": "chinese-2d-donghua",
+      "name": "Chinese 2D action donghua",
+      "category": "action",
+      "description": "Refined hand-drawn character design, flowing movement, martial arts and expressive action effects (one broad approach)",
+      "examples": [
+        "The King's Avatar",
+        "A Will Eternal"
+      ],
+      "images": [
+        {
+          "type": "character",
+          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/chinese-2d-donghua.webp"
+        }
+      ],
+      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/chinese-2d-donghua.md"
+    },
+    {
+      "id": "motion-comic",
+      "name": "Motion-comic action",
+      "category": "action",
+      "description": "Layered illustrated panels with selective movement and compositing",
+      "examples": [
+        "Watchmen: Motion Comic"
+      ],
+      "images": [
+        {
+          "type": "character",
+          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/motion-comic.webp"
+        }
+      ],
+      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/motion-comic.md"
+    },
+    {
+      "id": "rotoscope",
+      "name": "Rotoscoped action animation",
+      "category": "action",
+      "description": "Live-action-informed movement with illustrated treatment",
+      "examples": [
+        "A Scanner Darkly",
+        "Waking Life"
+      ],
+      "images": [
+        {
+          "type": "character",
+          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/rotoscope.webp"
+        }
+      ],
+      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/rotoscope.md"
+    },
+    {
+      "id": "pixel-art",
+      "name": "Pixel-art action",
+      "category": "action",
+      "description": "Deliberate pixel grid, restrained palette, discrete poses",
+      "examples": [
+        "Game-adjacent indie animation"
+      ],
+      "images": [
+        {
+          "type": "character",
+          "url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/assets/animation-styles/pixel-art.webp"
+        }
+      ],
+      "guide_url": "https://raw.githubusercontent.com/Deskstones/bloctoons-animation-skills/main/references/animation-styles/pixel-art.md"
+    }
+  ]
+}
