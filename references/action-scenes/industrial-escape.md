@@ -31,7 +31,7 @@ Adapt anatomy proportions within the target style, shape simplification, outline
 
 - [x] Western angular superhero
 - [x] Modern American comic-book
-- [ ] Western anime-inspired
+- [x] Western anime-inspired
 - [ ] Geometric action
 - [ ] Gritty graphic-novel action
 - [ ] Cinematic Western fantasy
