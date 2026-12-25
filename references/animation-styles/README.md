@@ -6,6 +6,7 @@ Each entry features the same [canonical reference character](../../assets/charac
 | --- | --- | --- |
 | Western angular superhero | ![Western angular superhero sample](../../assets/animation-styles/western-superhero.webp) | [Style guide](western-superhero.md) |
 | Modern American comic-book | ![Modern American comic-book sample](../../assets/animation-styles/modern-american-comic-book.webp) | [Style guide](modern-american-comic-book.md) |
+| Western anime-inspired | ![Western anime-inspired sample](../../assets/animation-styles/western-anime-inspired.webp) | [Style guide](western-anime-inspired.md) |
 
 More styles will be added individually. The artwork is original generated illustration, not a screenshot or character from a referenced production.
 
