@@ -29,7 +29,7 @@ Choose a medium/rendering pipeline, then choose shape language, line quality, sh
 | [Painterly fantasy anime](animation-styles/painterly-fantasy-anime.md) | Organic character shapes, textured landscapes, softness and detailed everyday motion | Spirited Away; Princess Mononoke |
 | [Highly detailed background anime](animation-styles/detailed-background-anime.md) | Lived-in environments, atmospheric light, detailed buildings and skies | Your Name; Weathering with You |
 | Shōjo-inspired designs | Expressive eyes, flowing lines, decorative emotional motifs | Sailor Moon; Cardcaptor Sakura |
-| Elastic exaggerated anime | Inventive proportions, expressive distortion, bold silhouettes | One Piece; Dr. Slump |
+| [Elastic exaggerated anime](animation-styles/elastic-action-anime.md) | Inventive proportions, expressive distortion, bold silhouettes | One Piece; Dr. Slump |
 | Chibi | Compact bodies, oversized heads, simplified facial acting | Isekai Quartet |
 | Expressive experimental anime | Deliberately loose linework, abstraction and varied drawing timing | Mob Psycho 100; Ping Pong the Animation |
 | Mecha / mechanical anime | Geometric machinery, cockpit/exterior framing, mechanically readable motion | Gundam; Redline (vehicle action) |
