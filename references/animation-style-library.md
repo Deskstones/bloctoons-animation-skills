@@ -25,7 +25,7 @@ Choose a medium/rendering pipeline, then choose shape language, line quality, sh
 | [Mature naturalistic anime](animation-styles/mature-naturalistic-anime.md) | Believable acting, subdued color, relatively natural proportions | Monster; Vinland Saga |
 | [Gothic/dark fantasy 2D](animation-styles/dark-fantasy-anime.md) | Shadow-heavy lighting, period or fantasy environments, detailed costumes | Vampire Hunter D: Bloodlust; Castlevania |
 | [Retro cel appearance](animation-styles/retro-90s-anime.md) | Flat opaque color, painted backgrounds, film-like texture, stepped holds | Cowboy Bebop; Trigun |
-| Cyberpunk / urban science fiction | Industrial details, dense futuristic environments, contrast and neon used selectively | Akira; Ghost in the Shell |
+| [Cyberpunk / urban science fiction](animation-styles/cyberpunk-anime.md) | Industrial details, dense futuristic environments, contrast and neon used selectively | Akira; Ghost in the Shell |
 | Painterly fantasy anime | Organic character shapes, textured landscapes, softness and detailed everyday motion | Spirited Away; Princess Mononoke |
 | Highly detailed background anime | Lived-in environments, atmospheric light, detailed buildings and skies | Your Name; Weathering with You |
 | Shōjo-inspired designs | Expressive eyes, flowing lines, decorative emotional motifs | Sailor Moon; Cardcaptor Sakura |
