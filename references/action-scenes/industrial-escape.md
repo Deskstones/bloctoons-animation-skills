@@ -40,7 +40,7 @@ Adapt anatomy proportions within the target style, shape simplification, outline
 - [x] Western angular superhero
 - [x] Modern American comic-book
 - [x] Western anime-inspired
-- [ ] Geometric action
+- [x] Geometric action
 - [ ] Gritty graphic-novel action
 - [ ] Cinematic Western fantasy
 - [ ] Classic shōnen action
