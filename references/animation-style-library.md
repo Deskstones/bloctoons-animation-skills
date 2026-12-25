@@ -27,7 +27,7 @@ Choose a medium/rendering pipeline, then choose shape language, line quality, sh
 | [Retro cel appearance](animation-styles/retro-90s-anime.md) | Flat opaque color, painted backgrounds, film-like texture, stepped holds | Cowboy Bebop; Trigun |
 | [Cyberpunk / urban science fiction](animation-styles/cyberpunk-anime.md) | Industrial details, dense futuristic environments, contrast and neon used selectively | Akira; Ghost in the Shell |
 | [Painterly fantasy anime](animation-styles/painterly-fantasy-anime.md) | Organic character shapes, textured landscapes, softness and detailed everyday motion | Spirited Away; Princess Mononoke |
-| Highly detailed background anime | Lived-in environments, atmospheric light, detailed buildings and skies | Your Name; Weathering with You |
+| [Highly detailed background anime](animation-styles/detailed-background-anime.md) | Lived-in environments, atmospheric light, detailed buildings and skies | Your Name; Weathering with You |
 | Shōjo-inspired designs | Expressive eyes, flowing lines, decorative emotional motifs | Sailor Moon; Cardcaptor Sakura |
 | Elastic exaggerated anime | Inventive proportions, expressive distortion, bold silhouettes | One Piece; Dr. Slump |
 | Chibi | Compact bodies, oversized heads, simplified facial acting | Isekai Quartet |
