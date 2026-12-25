@@ -1,0 +1,58 @@
+# Industrial Escape — action scene benchmark
+
+This original cinematic still is a controlled comparison of action-oriented animation visual languages. It supplements, and never replaces, the neutral character images in the [style gallery](../animation-styles/README.md).
+
+## Canonical composition
+
+![Industrial Escape canonical shot, Western angular superhero interpretation](../../assets/action-scenes/industrial-escape/western-superhero.webp)
+
+Use this exact scene image as the composition reference when generating other style interpretations. Use the target style's existing neutral character image as a separate character/style reference. Maintain the subject identity, scene geometry, pose, objects, lighting direction and camera; change the visual rendering language to match the target style. Preserve the character-only sample untouched.
+
+## Shot description
+
+BT-CHAR-001 is mid-leap over a low chipped concrete road barricade, heading screen-right toward a parked two-wheeled red-and-dark-metal futuristic motorcycle in an industrial street. He wears the canonical dark teal open jacket, mustard shirt, charcoal trousers and brown boots. He is visible in full body, on the left half of the frame, with the leading knee raised and trailing leg extended. His jacket hem follows his momentum. The motorcycle occupies the right half, in a three-quarter side view, on its kickstand, with the front pointing screen-right.
+
+The immediate foreground at left holds a cropped wooden crate and rusty barrel, with rubble on the cracked road. Brick and concrete industrial buildings rise on either side; weathered and broken windows, distant industrial buildings and elevated structures, overhead cables, an exposed rusted pipe releasing steam at upper right, and a small electrical utility box emitting a few sparks at right provide depth and material variety. Dust rises near the barricade. Warm low afternoon sunlight enters from upper left; cooler cast shadows extend over the road. The camera is low, wide and oblique, near street level, with a clear perspective down the street. Preserve the composition and relative placements from the canonical image above, including the visible silhouette and complete motorcycle.
+
+## Locked elements
+
+- Original canonical character, costume, silhouette intent, jump direction and pose.
+- Motorcycle silhouette, red tank, front-wheel direction, handlebar, engine, two wheels and parked position.
+- Barricade, foreground crate and barrel, cracked pavement, rubble, buildings, cables, pipe, utility box, steam, sparks and dust.
+- Low-angle three-quarter wide camera, foreground/middle-ground/background depth, framing and perspective.
+- Warm left-side sunlight, shadow direction, general time of day and environmental palette.
+- Single frame, landscape 16:9, WebP 640 × 360 for the comparison image. No new characters, objects, text, captions, logos or panels.
+
+## Allowed style differences
+
+Adapt anatomy proportions within the target style, shape simplification, outline treatment, shadow rendering, color treatment, textures and effects rendering. Do not alter the story moment, pose into a new action, camera placement or object positions to demonstrate the style. Avoid copying characters, machinery designs or frames from existing works.
+
+## Target action categories (23)
+
+- [x] Western angular superhero
+- [ ] Modern American comic-book
+- [ ] Western anime-inspired
+- [ ] Geometric action
+- [ ] Gritty graphic-novel action
+- [ ] Cinematic Western fantasy
+- [ ] Classic shōnen action
+- [ ] Muscular martial arts
+- [ ] Modern cinematic action anime
+- [ ] Mature naturalistic anime
+- [ ] Gothic dark fantasy
+- [ ] Retro 1990s anime
+- [ ] Cyberpunk anime
+- [ ] Painterly fantasy anime
+- [ ] Highly detailed background anime
+- [ ] Elastic exaggerated action
+- [ ] Experimental action anime
+- [ ] Mecha / mechanical anime
+- [ ] Ink-brush martial arts
+- [ ] Chinese 2D action donghua
+- [ ] Motion-comic action
+- [ ] Rotoscoped action
+- [ ] Pixel-art action
+
+## Review criteria
+
+Character identity, pose, motorbike and environment legibility; spatial continuity and perspective; consistent direction of illumination; appropriate target rendering across human, architecture, machine, props and effects. A still can demonstrate visual staging and action anticipation, but not actual motion timing or physics across frames.

@@ -12,12 +12,18 @@
 - Flat color fills and sharp-edged cel shadows; restrained shading and minimal surface texture.
 - Legible body shapes and a neutral three-quarter stance.
 
+## Action scene comparison — Industrial Escape
+
+![The Industrial Escape benchmark in Western angular superhero style](../../assets/action-scenes/industrial-escape/western-superhero.webp)
+
+This second reference preserves the original neutral character study above while demonstrating the style across a dynamic jumping pose, a parked original motorcycle, weathered industrial buildings, foreground props, warm directional light, steam, sparks and dust. Angular cel shadows, bold silhouettes and clear perspective carry through the entire composition. The scene also establishes the canonical visual layout for subsequent [Industrial Escape comparisons](../action-scenes/industrial-escape.md).
+
 ## Motion grammar
 
 Use readable poses, purposeful movement, grounded contacts, controlled timing and clear silhouettes. Use strong perspective and cut on action where justified; hold poses during calm or dialogue beats. Typical production aesthetics may vary in movement density and detail.
 
 ## Use and limitations
 
-Useful for readable heroic action, dramatic confrontations, or stylized everyday dialogue. The still sample demonstrates the visual design only, not the animation's timing or performance. Do not infer a fixed frame rate or motion quality from this image.
+Useful for readable heroic action, dramatic confrontations, or stylized everyday dialogue. The two stills demonstrate character design and staged environmental action only, not animation timing or performance. Do not infer a fixed frame rate or motion quality from this image.
 
 Refer to the [style library](../animation-style-library.md) for taxonomy and to the [canonical character](../../assets/characters/README.md) when creating alternate versions. Representative aesthetic examples include Justice League Unlimited and Batman: The Animated Series; analyze general properties without copying distinctive existing assets.
