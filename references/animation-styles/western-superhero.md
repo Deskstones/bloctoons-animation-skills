@@ -14,9 +14,9 @@
 
 ## Action scene comparison — Industrial Escape
 
-![The Industrial Escape benchmark in Western angular superhero style](../../assets/action-scenes/industrial-escape/western-superhero-v2.webp)
+![The Industrial Escape benchmark in Western angular superhero style](../../assets/action-scenes/industrial-escape/western-superhero-v2.png)
 
-This second reference preserves the original neutral character study above while demonstrating the style across a dynamic jumping pose, a reacting adult woman, an alert tan dog, a parked original motorcycle, weathered industrial buildings, foreground props, warm directional light, steam, sparks and dust. Angular cel shadows, bold silhouettes and clear perspective carry through the entire composition. This revised scene establishes the canonical visual layout for subsequent [Industrial Escape comparisons](../action-scenes/industrial-escape.md).
+This second reference preserves the original neutral character study above while demonstrating the style across a dynamic jumping pose, a reacting adult woman, an alert tan dog, a parked original motorcycle, weathered industrial buildings, foreground props, warm directional light, steam, sparks and dust. Angular cel shadows, bold silhouettes and clear perspective carry through the entire composition. The scene is preserved in its original full-resolution PNG (1672 × 941) so small details remain available. This revised scene establishes the canonical visual layout for subsequent [Industrial Escape comparisons](../action-scenes/industrial-escape.md).
 
 ## Motion grammar
 

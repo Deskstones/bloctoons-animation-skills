@@ -6,7 +6,7 @@ This original cinematic still is a controlled comparison of action-oriented anim
 
 This revision adds the woman and dog to the original scene. Earlier one-person scene illustrations are retained as pending revisions until they match the new composition.
 
-![Industrial Escape canonical shot, Western angular superhero interpretation](../../assets/action-scenes/industrial-escape/western-superhero-v2.webp)
+![Industrial Escape canonical shot, Western angular superhero interpretation](../../assets/action-scenes/industrial-escape/western-superhero-v2.png)
 
 Use this exact scene image as the composition reference when generating other style interpretations. Use the target style's existing neutral character image as a separate character/style reference. Maintain the three subjects' identities, scene geometry, poses, objects, lighting direction and camera; change the visual rendering language to match the target style. Preserve the character-only sample untouched.
 
@@ -29,7 +29,7 @@ The immediate foreground at left holds a cropped wooden crate and rusty barrel, 
 - Barricade, foreground crate and barrel, cracked pavement, rubble, buildings, cables, pipe, utility box, steam, sparks and dust.
 - Low-angle three-quarter wide camera, foreground/middle-ground/background depth, framing and perspective.
 - Warm left-side sunlight, shadow direction, general time of day and environmental palette.
-- Single frame, landscape 16:9, WebP 640 × 360 for the comparison image. Exactly two human characters and one dog; no additional characters, animals, new objects, text, captions, logos or panels.
+- Single frame, approximately 16:9 landscape, original full-resolution PNG for the action-scene image. Preserve the generated pixel dimensions (the revised master is 1672 × 941); do not downscale or apply lossy recompression. The neutral character sheets remain compact WebP references. Exactly two human characters and one dog; no additional characters, animals, new objects, text, captions, logos or panels.
 
 ## Allowed style differences
 

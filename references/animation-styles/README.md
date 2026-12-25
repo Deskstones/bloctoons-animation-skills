@@ -4,7 +4,7 @@ Each entry preserves the original character-only study of the same [canonical re
 
 | Style | Character reference | Action scene — Industrial Escape | Documentation |
 | --- | --- | --- | --- |
-| Western angular superhero | ![Western angular superhero sample](../../assets/animation-styles/western-superhero.webp) | ![Western angular superhero Industrial Escape scene](../../assets/action-scenes/industrial-escape/western-superhero-v2.webp) | [Style guide](western-superhero.md) |
+| Western angular superhero | ![Western angular superhero sample](../../assets/animation-styles/western-superhero.webp) | ![Western angular superhero Industrial Escape scene](../../assets/action-scenes/industrial-escape/western-superhero-v2.png) | [Style guide](western-superhero.md) |
 | Modern American comic-book | ![Modern American comic-book sample](../../assets/animation-styles/modern-american-comic-book.webp) | ![Modern American comic-book Industrial Escape scene](../../assets/action-scenes/industrial-escape/modern-american-comic-book.webp) **Revision pending** | [Style guide](modern-american-comic-book.md) |
 | Western anime-inspired | ![Western anime-inspired sample](../../assets/animation-styles/western-anime-inspired.webp) | ![Western anime-inspired Industrial Escape scene](../../assets/action-scenes/industrial-escape/western-anime-inspired.webp) **Revision pending** | [Style guide](western-anime-inspired.md) |
 | Stylised geometric | ![Stylised geometric sample](../../assets/animation-styles/geometric-stylization.webp) | — | [Style guide](geometric-stylization.md) |
@@ -35,4 +35,4 @@ Each entry preserves the original character-only study of the same [canonical re
 
 More styles and action-scene comparisons will be added individually. A dash in the scene column indicates that no benchmark scene has been illustrated for that style yet. The artwork is original generated illustration, not a screenshot or character from a referenced production.
 
-Images: WebP, target 640 × 360; original character master kept separately at higher resolution.
+Character references: WebP, target 640 × 360; original character master kept separately at higher resolution. Revised action scene references: original full-resolution PNG, without downscaling or lossy recompression. Earlier scenes marked revision pending may still use lower-resolution WebP; they will be replaced with original PNGs when revised.
