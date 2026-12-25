@@ -18,6 +18,10 @@ Example instruction to an agent:
 
 Access and automatic skill discovery depend on your agent's integration. A URL alone does not guarantee that it reads nested files.
 
+## Illustrated style gallery
+
+Explore the [visual animation style comparisons](references/animation-styles/README.md), using one consistent [original reference character](assets/characters/README.md) to isolate style differences. The gallery will grow as new styles are illustrated.
+
 ## Repository map
 
 | Path | Purpose |

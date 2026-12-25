@@ -1,0 +1,11 @@
+# Illustrated animation style comparison
+
+Each entry features the same [canonical reference character](../../assets/characters/README.md), with neutral pose, costume and background held constant wherever the style allows. This makes the differences in rendering, linework, anatomy, shading and texture easier to compare.
+
+| Style | Sample | Documentation |
+| --- | --- | --- |
+| Western angular superhero | ![Western angular superhero sample](../../assets/animation-styles/western-superhero.webp) | [Style guide](western-superhero.md) |
+
+More styles will be added individually. The artwork is original generated illustration, not a screenshot or character from a referenced production.
+
+Images: WebP, target 640 × 360; master reference kept separately at higher resolution.

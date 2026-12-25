@@ -1,12 +1,16 @@
 # Animation style library
 
+## Illustrated comparisons
+
+[View the growing illustrated style gallery](animation-styles/README.md). Each example uses the same [original reference character](../assets/characters/README.md) so the visual differences can be isolated.
+
 ## How to select a style
 
 Choose a medium/rendering pipeline, then choose shape language, line quality, shading, texture, palette, layout and movement grammar. Genre (dark fantasy, cyberpunk), demographics (shōnen, shōjo, seinen), regional labels (anime, donghua) and technique (stop motion, cel shading) are different dimensions, not mutually exclusive types. Reference titles illustrate recognizable broad aesthetics; do not copy specific designs or frames.
 
 | Style family | Defining properties | Illustrative productions |
 | --- | --- | --- |
-| Western angular superhero | Bold angular silhouettes, clean lines, flat cel shading, simplified heroic muscles, strong staging | Batman: The Animated Series; Justice League Unlimited |
+| [Western angular superhero](animation-styles/western-superhero.md) | Bold angular silhouettes, clean lines, flat cel shading, simplified heroic muscles, strong staging | Batman: The Animated Series; Justice League Unlimited |
 | Modern comic-book television | More complex anatomy, expressive acting, clear outlines and cinematic staging | Invincible; Young Justice |
 | Western anime-influenced | Western character design mixed with anime staging, expression and timing | Avatar: The Last Airbender; The Boondocks |
 | Geometric stylization | Strong shape masses, negative space, flat graphic compositions | Samurai Jack; Primal |
