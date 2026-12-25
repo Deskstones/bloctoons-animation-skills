@@ -31,7 +31,7 @@ Choose a medium/rendering pipeline, then choose shape language, line quality, sh
 | Shōjo-inspired designs | Expressive eyes, flowing lines, decorative emotional motifs | Sailor Moon; Cardcaptor Sakura |
 | [Elastic exaggerated anime](animation-styles/elastic-action-anime.md) | Inventive proportions, expressive distortion, bold silhouettes | One Piece; Dr. Slump |
 | Chibi | Compact bodies, oversized heads, simplified facial acting | Isekai Quartet |
-| Expressive experimental anime | Deliberately loose linework, abstraction and varied drawing timing | Mob Psycho 100; Ping Pong the Animation |
+| [Expressive experimental anime](animation-styles/experimental-action-anime.md) | Deliberately loose linework, abstraction and varied drawing timing | Mob Psycho 100; Ping Pong the Animation |
 | Mecha / mechanical anime | Geometric machinery, cockpit/exterior framing, mechanically readable motion | Gundam; Redline (vehicle action) |
 | Gritty graphic-novel action | Rough textured contours, weathered locations, heavy cel shadows, expressive anatomy | Afro Samurai; Seis Manos |
 | Cinematic western anime-inspired fantasy | Mature stylization, sophisticated shadows, detailed environments | Blood of Zeus; The Witcher: Nightmare of the Wolf |
