@@ -12,6 +12,7 @@ Each entry features the same [canonical reference character](../../assets/charac
 | Exaggerated graphic comedy cartoon | ![Exaggerated graphic comedy cartoon sample](../../assets/animation-styles/graphic-comedy-cartoon.webp) | [Style guide](graphic-comedy-cartoon.md) |
 | Expressive children's cartoon | ![Expressive children's cartoon sample](../../assets/animation-styles/expressive-childrens-cartoon.webp) | [Style guide](expressive-childrens-cartoon.md) |
 | Classical theatrical 2D | ![Classical theatrical 2D sample](../../assets/animation-styles/classical-theatrical.webp) | [Style guide](classical-theatrical.md) |
+| Classical feature 2D | ![Classical feature 2D sample](../../assets/animation-styles/classical-feature-2d.webp) | [Style guide](classical-feature-2d.md) |
 
 More styles will be added individually. The artwork is original generated illustration, not a screenshot or character from a referenced production.
 
