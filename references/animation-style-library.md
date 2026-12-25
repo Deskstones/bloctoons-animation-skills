@@ -49,7 +49,7 @@ Choose a medium/rendering pipeline, then choose shape language, line quality, sh
 | Cutout/rigged 2D | Flat assembled shapes, joint-based articulation, simplified motion | South Park; some educational animation |
 | Puppet stop motion | Physical-feeling surfaces and deliberately photographed poses | Coraline; Fantastic Mr. Fox |
 | Clay animation | Sculpted, deformable tactile characters | Wallace & Gromit; Shaun the Sheep |
-| Rotoscope | Live-action-informed movement with illustrated treatment | A Scanner Darkly; Waking Life |
+| [Rotoscope](animation-styles/rotoscope.md) | Live-action-informed movement with illustrated treatment | A Scanner Darkly; Waking Life |
 | Flat vector | Simple color blocks, clean precise geometry | Peppa Pig; explainer animation |
 | Silhouette | High contrast profiles, dramatic shapes with minimal detail | The Adventures of Prince Achmed |
 | Pixel art | Deliberate pixel grid, restrained palette, discrete poses | Game-adjacent indie animation |

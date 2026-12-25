@@ -30,6 +30,7 @@ Each entry features the same [canonical reference character](../../assets/charac
 | Ink-brush martial arts animation | ![Ink-brush martial arts sample](../../assets/animation-styles/ink-brush-martial-arts.webp) | [Style guide](ink-brush-martial-arts.md) |
 | Chinese 2D action donghua | ![Chinese 2D action donghua sample](../../assets/animation-styles/chinese-2d-donghua.webp) | [Style guide](chinese-2d-donghua.md) |
 | Motion-comic action | ![Motion-comic action sample](../../assets/animation-styles/motion-comic.webp) | [Style guide](motion-comic.md) |
+| Rotoscoped action animation | ![Rotoscope-inspired character sample](../../assets/animation-styles/rotoscope.webp) | [Style guide](rotoscope.md) |
 
 More styles will be added individually. The artwork is original generated illustration, not a screenshot or character from a referenced production.
 
