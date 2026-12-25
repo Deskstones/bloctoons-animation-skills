@@ -1,6 +1,6 @@
 # Illustrated animation style comparison
 
-Each entry features the same [canonical reference character](../../assets/characters/README.md), with neutral pose, costume and background held constant wherever the style allows. For environment-defined styles, the background deliberately changes to show the relevant technique. This makes the differences in rendering, linework, anatomy, shading and texture easier to compare.
+Each entry features the same [canonical reference character](../../assets/characters/README.md), with neutral pose, costume and background held constant wherever the style allows. All style samples are character-only on a plain neutral backdrop; environmental characteristics are described in the guides rather than illustrated in the character studies. This makes the differences in rendering, linework, anatomy, shading and texture easier to compare.
 
 | Style | Sample | Documentation |
 | --- | --- | --- |
@@ -21,7 +21,7 @@ Each entry features the same [canonical reference character](../../assets/charac
 | Retro 1990s anime | ![Retro 1990s anime sample](../../assets/animation-styles/retro-90s-anime.webp) | [Style guide](retro-90s-anime.md) |
 | Cyberpunk anime | ![Cyberpunk anime sample](../../assets/animation-styles/cyberpunk-anime.webp) | [Style guide](cyberpunk-anime.md) |
 | Painterly fantasy anime | ![Painterly fantasy anime sample](../../assets/animation-styles/painterly-fantasy-anime.webp) | [Style guide](painterly-fantasy-anime.md) |
-| Photorealistic-detail background anime | ![Photorealistic-detail background anime sample](../../assets/animation-styles/detailed-background-anime.webp) | [Style guide](detailed-background-anime.md) |
+| Photorealistic-detail background anime | ![Character-only sample for photorealistic-detail background anime](../../assets/animation-styles/detailed-background-anime.webp) | [Style guide](detailed-background-anime.md) |
 
 More styles will be added individually. The artwork is original generated illustration, not a screenshot or character from a referenced production.
 
