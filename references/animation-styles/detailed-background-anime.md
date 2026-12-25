@@ -1,6 +1,6 @@
 # Photorealistic-detail background anime
 
-![BT-CHAR-001, character-only study on a neutral backdrop](../../assets/animation-styles/detailed-background-anime.webp)
+![BT-CHAR-001, character-only study on a neutral backdrop](../../assets/animation-styles/detailed-background-anime-character-only.webp)
 
 **Style family:** Anime combining stylized drawn characters with highly detailed, near-photorealistically rendered environmental artwork, atmospheric perspective and realistic lighting. This is a background-design approach, not a separate character-anatomy style.
 

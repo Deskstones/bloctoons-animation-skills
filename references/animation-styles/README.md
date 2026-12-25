@@ -21,7 +21,7 @@ Each entry features the same [canonical reference character](../../assets/charac
 | Retro 1990s anime | ![Retro 1990s anime sample](../../assets/animation-styles/retro-90s-anime.webp) | [Style guide](retro-90s-anime.md) |
 | Cyberpunk anime | ![Cyberpunk anime sample](../../assets/animation-styles/cyberpunk-anime.webp) | [Style guide](cyberpunk-anime.md) |
 | Painterly fantasy anime | ![Painterly fantasy anime sample](../../assets/animation-styles/painterly-fantasy-anime.webp) | [Style guide](painterly-fantasy-anime.md) |
-| Photorealistic-detail background anime | ![Character-only sample for photorealistic-detail background anime](../../assets/animation-styles/detailed-background-anime.webp) | [Style guide](detailed-background-anime.md) |
+| Photorealistic-detail background anime | ![Character-only sample for photorealistic-detail background anime](../../assets/animation-styles/detailed-background-anime-character-only.webp) | [Style guide](detailed-background-anime.md) |
 
 More styles will be added individually. The artwork is original generated illustration, not a screenshot or character from a referenced production.
 
