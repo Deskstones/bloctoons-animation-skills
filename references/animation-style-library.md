@@ -52,7 +52,7 @@ Choose a medium/rendering pipeline, then choose shape language, line quality, sh
 | [Rotoscope](animation-styles/rotoscope.md) | Live-action-informed movement with illustrated treatment | A Scanner Darkly; Waking Life |
 | Flat vector | Simple color blocks, clean precise geometry | Peppa Pig; explainer animation |
 | Silhouette | High contrast profiles, dramatic shapes with minimal detail | The Adventures of Prince Achmed |
-| Pixel art | Deliberate pixel grid, restrained palette, discrete poses | Game-adjacent indie animation |
+| [Pixel art](animation-styles/pixel-art.md) | Deliberate pixel grid, restrained palette, discrete poses | Game-adjacent indie animation |
 | Mixed media | Collage, pencil, paint, photographic or material textures | Experimental shorts |
 
 ## Style specification fields

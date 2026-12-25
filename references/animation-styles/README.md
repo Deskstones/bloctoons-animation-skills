@@ -31,6 +31,7 @@ Each entry features the same [canonical reference character](../../assets/charac
 | Chinese 2D action donghua | ![Chinese 2D action donghua sample](../../assets/animation-styles/chinese-2d-donghua.webp) | [Style guide](chinese-2d-donghua.md) |
 | Motion-comic action | ![Motion-comic action sample](../../assets/animation-styles/motion-comic.webp) | [Style guide](motion-comic.md) |
 | Rotoscoped action animation | ![Rotoscope-inspired character sample](../../assets/animation-styles/rotoscope.webp) | [Style guide](rotoscope.md) |
+| Pixel-art action | ![Original pixel-art action character sample](../../assets/animation-styles/pixel-art.webp) | [Style guide](pixel-art.md) |
 
 More styles will be added individually. The artwork is original generated illustration, not a screenshot or character from a referenced production.
 
