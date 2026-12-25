@@ -24,6 +24,7 @@ Each entry features the same [canonical reference character](../../assets/charac
 | Photorealistic-detail background anime | ![Character-only sample for photorealistic-detail background anime](../../assets/animation-styles/detailed-background-anime-character-only.webp) | [Style guide](detailed-background-anime.md) |
 | Elastic exaggerated action anime | ![Elastic exaggerated action anime sample](../../assets/animation-styles/elastic-action-anime.webp) | [Style guide](elastic-action-anime.md) |
 | Experimental action anime | ![Experimental action anime sample](../../assets/animation-styles/experimental-action-anime.webp) | [Style guide](experimental-action-anime.md) |
+| Mecha / mechanical anime | ![Mecha anime character-only sample](../../assets/animation-styles/mecha-anime.webp) | [Style guide](mecha-anime.md) |
 
 More styles will be added individually. The artwork is original generated illustration, not a screenshot or character from a referenced production.
 
