@@ -17,6 +17,7 @@ Each entry features the same [canonical reference character](../../assets/charac
 | Muscular martial arts anime | ![Muscular martial arts anime sample](../../assets/animation-styles/muscular-martial-arts-anime.webp) | [Style guide](muscular-martial-arts-anime.md) |
 | Modern cinematic action anime | ![Modern cinematic action anime sample](../../assets/animation-styles/cinematic-action-anime.webp) | [Style guide](cinematic-action-anime.md) |
 | Mature naturalistic anime | ![Mature naturalistic anime sample](../../assets/animation-styles/mature-naturalistic-anime.webp) | [Style guide](mature-naturalistic-anime.md) |
+| Dark fantasy anime | ![Dark fantasy anime sample](../../assets/animation-styles/dark-fantasy-anime.webp) | [Style guide](dark-fantasy-anime.md) |
 
 More styles will be added individually. The artwork is original generated illustration, not a screenshot or character from a referenced production.
 

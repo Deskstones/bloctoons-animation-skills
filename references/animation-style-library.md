@@ -23,7 +23,7 @@ Choose a medium/rendering pipeline, then choose shape language, line quality, sh
 | [Muscular martial arts](animation-styles/muscular-martial-arts-anime.md) | Dramatic anatomy, rigid silhouettes, forceful movement accents | Dragon Ball Z; Baki |
 | [Cinematic action anime](animation-styles/cinematic-action-anime.md) | Grounded framing, refined linework, anime effects, realistic or varied body proportions | Chainsaw Man; Jujutsu Kaisen |
 | [Mature naturalistic anime](animation-styles/mature-naturalistic-anime.md) | Believable acting, subdued color, relatively natural proportions | Monster; Vinland Saga |
-| Gothic/dark fantasy 2D | Shadow-heavy lighting, period or fantasy environments, detailed costumes | Vampire Hunter D: Bloodlust; Castlevania |
+| [Gothic/dark fantasy 2D](animation-styles/dark-fantasy-anime.md) | Shadow-heavy lighting, period or fantasy environments, detailed costumes | Vampire Hunter D: Bloodlust; Castlevania |
 | Retro cel appearance | Flat opaque color, painted backgrounds, film-like texture, stepped holds | Cowboy Bebop; Trigun |
 | Cyberpunk / urban science fiction | Industrial details, dense futuristic environments, contrast and neon used selectively | Akira; Ghost in the Shell |
 | Painterly fantasy anime | Organic character shapes, textured landscapes, softness and detailed everyday motion | Spirited Away; Princess Mononoke |
