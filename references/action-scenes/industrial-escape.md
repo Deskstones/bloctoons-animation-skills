@@ -4,7 +4,7 @@ This original cinematic still is a controlled comparison of action-oriented anim
 
 ## Canonical composition (revised)
 
-This revision adds the woman and dog to the original scene. Earlier one-person scene illustrations are retained as pending revisions until they match the new composition.
+This revision adds the woman and dog to the original scene. All three earlier one-person scene illustrations have now been superseded by the revised benchmark images; subsequent comparisons use the new composition.
 
 ![Industrial Escape canonical shot, Western angular superhero interpretation](../../assets/action-scenes/industrial-escape/western-superhero-v2.png)
 
@@ -39,7 +39,7 @@ Adapt anatomy proportions within the target style, shape simplification, outline
 
 - [x] Western angular superhero
 - [x] Modern American comic-book
-- [ ] Western anime-inspired — revision pending
+- [x] Western anime-inspired
 - [ ] Geometric action
 - [ ] Gritty graphic-novel action
 - [ ] Cinematic Western fantasy
