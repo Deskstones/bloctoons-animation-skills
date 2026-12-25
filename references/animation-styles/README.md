@@ -15,6 +15,7 @@ Each entry features the same [canonical reference character](../../assets/charac
 | Classical feature 2D | ![Classical feature 2D sample](../../assets/animation-styles/classical-feature-2d.webp) | [Style guide](classical-feature-2d.md) |
 | Classic shōnen-inspired action anime | ![Classic shōnen-inspired action anime sample](../../assets/animation-styles/classic-shonen-anime.webp) | [Style guide](classic-shonen-anime.md) |
 | Muscular martial arts anime | ![Muscular martial arts anime sample](../../assets/animation-styles/muscular-martial-arts-anime.webp) | [Style guide](muscular-martial-arts-anime.md) |
+| Modern cinematic action anime | ![Modern cinematic action anime sample](../../assets/animation-styles/cinematic-action-anime.webp) | [Style guide](cinematic-action-anime.md) |
 
 More styles will be added individually. The artwork is original generated illustration, not a screenshot or character from a referenced production.
 
