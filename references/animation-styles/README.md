@@ -28,6 +28,7 @@ Each entry features the same [canonical reference character](../../assets/charac
 | Gritty graphic-novel action | ![Gritty graphic-novel action sample](../../assets/animation-styles/gritty-graphic-novel-action.webp) | [Style guide](gritty-graphic-novel-action.md) |
 | Cinematic Western anime-inspired fantasy | ![Cinematic Western fantasy sample](../../assets/animation-styles/cinematic-western-fantasy.webp) | [Style guide](cinematic-western-fantasy.md) |
 | Ink-brush martial arts animation | ![Ink-brush martial arts sample](../../assets/animation-styles/ink-brush-martial-arts.webp) | [Style guide](ink-brush-martial-arts.md) |
+| Chinese 2D action donghua | ![Chinese 2D action donghua sample](../../assets/animation-styles/chinese-2d-donghua.webp) | [Style guide](chinese-2d-donghua.md) |
 
 More styles will be added individually. The artwork is original generated illustration, not a screenshot or character from a referenced production.
 

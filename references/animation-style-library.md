@@ -41,6 +41,7 @@ Choose a medium/rendering pipeline, then choose shape language, line quality, sh
 | Comic-book 3D/hybrid | Graphic textures, stepped exposures, comics-inspired accents | Spider-Man: Into the Spider-Verse; TMNT: Mutant Mayhem |
 | Cel-shaded 3D | Simplified lighting bands and stylized outlines over dimensional models | Dragon Ball Super: Super Hero; Trigun Stampede |
 | Photorealistic CGI | Highly detailed materials, naturalistic lighting and anatomy | Selected Love, Death & Robots episodes |
+| [Chinese 2D action donghua](animation-styles/chinese-2d-donghua.md) | Refined hand-drawn character design, flowing movement, martial arts and expressive action effects (one broad approach) | The King's Avatar; A Will Eternal |
 | 3D fantasy donghua | Elaborate environments, supernatural effects and stylized dimensional characters | Soul Land; Battle Through the Heavens |
 | [Ink/brush-influenced animation](animation-styles/ink-brush-martial-arts.md) | Brush texture, expressive shapes, painterly action | Fog Hill of Five Elements |
 | Motion comic | Layered illustrated panels with selective movement and compositing | Watchmen: Motion Comic |
