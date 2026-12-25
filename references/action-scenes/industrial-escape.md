@@ -41,7 +41,7 @@ Adapt anatomy proportions within the target style, shape simplification, outline
 - [x] Modern American comic-book
 - [x] Western anime-inspired
 - [x] Geometric action
-- [ ] Gritty graphic-novel action
+- [x] Gritty graphic-novel action
 - [ ] Cinematic Western fantasy
 - [ ] Classic shōnen action
 - [ ] Muscular martial arts
