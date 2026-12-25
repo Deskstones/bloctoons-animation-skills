@@ -17,7 +17,7 @@ Choose a medium/rendering pipeline, then choose shape language, line quality, sh
 | [Adult sitcom 2D](animation-styles/adult-sitcom-animation.md) | Simplified recurring proportions, limited animation, dialogue and reaction holds | Family Guy; The Simpsons |
 | [Exaggerated graphic comedy cartoon](animation-styles/graphic-comedy-cartoon.md) | Extreme shape contrast, stylized anatomy, graphic lines, vivid flat color | Dexter's Laboratory; Johnny Bravo |
 | [Expressive children's cartoon](animation-styles/expressive-childrens-cartoon.md) | Flexible shapes, elastic facial expressions, playful color and comedic movement | SpongeBob SquarePants; The Fairly OddParents |
-| Classical theatrical 2D | Expressive squash and stretch, physical comedy, pose-driven movement | Tom and Jerry; Looney Tunes |
+| [Classical theatrical 2D](animation-styles/classical-theatrical.md) | Expressive squash and stretch, physical comedy, pose-driven movement | Tom and Jerry; Looney Tunes |
 | Classical feature 2D | Detailed model sheets, expressive full-body acting, painterly backgrounds | Tarzan; Mulan |
 | Shōnen-inspired action | Expressive anime faces, sharp poses, dynamic movement and heightened effects | Naruto; Bleach |
 | Muscular martial arts | Dramatic anatomy, rigid silhouettes, forceful movement accents | Dragon Ball Z; Baki |

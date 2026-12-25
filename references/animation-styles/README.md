@@ -11,6 +11,7 @@ Each entry features the same [canonical reference character](../../assets/charac
 | American adult sitcom | ![American adult sitcom sample](../../assets/animation-styles/adult-sitcom-animation.webp) | [Style guide](adult-sitcom-animation.md) |
 | Exaggerated graphic comedy cartoon | ![Exaggerated graphic comedy cartoon sample](../../assets/animation-styles/graphic-comedy-cartoon.webp) | [Style guide](graphic-comedy-cartoon.md) |
 | Expressive children's cartoon | ![Expressive children's cartoon sample](../../assets/animation-styles/expressive-childrens-cartoon.webp) | [Style guide](expressive-childrens-cartoon.md) |
+| Classical theatrical 2D | ![Classical theatrical 2D sample](../../assets/animation-styles/classical-theatrical.webp) | [Style guide](classical-theatrical.md) |
 
 More styles will be added individually. The artwork is original generated illustration, not a screenshot or character from a referenced production.
 
