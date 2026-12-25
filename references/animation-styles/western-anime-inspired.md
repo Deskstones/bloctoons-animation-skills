@@ -13,6 +13,8 @@
 
 ## Action scene comparison — Industrial Escape
 
+**Benchmark revision pending:** This existing action image represents the earlier composition without the woman and dog. Preserve the neutral character reference, and regenerate the action scene from the revised three-subject benchmark before treating it as complete.
+
 ![Industrial Escape in Western anime-inspired animation](../../assets/action-scenes/industrial-escape/western-anime-inspired.webp)
 
 The original neutral character reference above remains unchanged. In the same [Industrial Escape benchmark](../action-scenes/industrial-escape.md), the character's more expressive anime-influenced eyes, simplified facial planes, lean silhouette, graphic folds and clean color blocks carry through a dynamic pose. The motorcycle, buildings, weathering, steam and sparks receive a similarly simplified treatment. The original shot framing, object positions and lighting direction are closely maintained, with minor drawing and proportion differences appropriate to the style.
